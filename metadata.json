@@ -1,0 +1,5 @@
+{
+  "name": "VibeUI Studio",
+  "description": "A collaborative UI prototyping environment where users and LLMs work together. Drag-and-drop controls, context-aware generation, and Python/Web GUI code export.",
+  "requestFramePermissions": []
+}
